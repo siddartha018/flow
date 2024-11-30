@@ -1,3 +1,5 @@
 /.cache/
 /zig-out/
 /.zig-cache/
+config.bat
+node_modules
